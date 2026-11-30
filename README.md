@@ -15,9 +15,9 @@
   <a href="https://alexis272617-design.github.io/FarmaControl/">Ver la demostración web</a>
 </p>
 
-> **Estado: en desarrollo.** El modelo no está completo y se actualiza a medida que avanza el proyecto.
-> La demostración web es una réplica en JavaScript de la lógica del modelo Java; guarda sus datos solo en tu navegador.
-> Sus usuarios de prueba son ficticios.
+> **Estado: terminado: Versión final académica alineada con el modelo de dominio FarmaControl.
+Incluye control de inventario por lotes, compras, ventas, deudas con proveedores,
+devoluciones, cierres diarios, consolidación financiera, gestión de usuarios y control FEFO.
 
 ## Qué resuelve
 
